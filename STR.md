@@ -6,7 +6,7 @@
 
 ![movies folder](https://user-images.githubusercontent.com/90409597/236705355-7b5a3b71-bbe7-4282-bd4b-ed2b4256849a.png)
 
->After that type the command `make -F Makefile.str` and you should be able to create a STR in the `movie` folder
+>After that, type the command `make -F Makefile.str` and you should be able to create a STR in the `movie` folder
 
 ![showing STR file](https://user-images.githubusercontent.com/90409597/236705491-02103fba-410c-4863-ac89-661c767d896a.png)
 
