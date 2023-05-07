@@ -2,7 +2,7 @@
 >STR is a type of format used on ps1 to play videos!
 
 ## How do I make my own STR?
->First you must put your video in the `movies` folder (it must be an mp4), I also suggest you cut the video resolution to be proportional to 4:3, because the video resolution will be 320x240
+>First you must put your video in the `movies` folder (it must be an mp4), I also suggest you crop the video to be proportional to 4:3, because the video resolution will be 320x240
 
 ![movies folder](https://user-images.githubusercontent.com/90409597/236705355-7b5a3b71-bbe7-4282-bd4b-ed2b4256849a.png)
 
