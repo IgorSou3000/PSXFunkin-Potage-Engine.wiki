@@ -19,7 +19,7 @@
 
 ![showing movie.c file](https://user-images.githubusercontent.com/90409597/236705672-eedd405b-1bb9-4c22-91c4-e42190ae6922.png)
 
->Inside that file, all you need to do is put the path of your STR, the `frame count` and when the STR should be played, for example if you want to play the cutscene ugh in bopeebo music, change the `StageId_Max` for `StageId_Bopeebo`
+>Inside that file, all you need to do is put the path of your STR, the `frame count` and when the STR should be played, for example if you want to play the cutscene ugh in bopeebo music, change the `StageId_Max` to `StageId_Bopeebo`
 
 ![showing movie.c inside](https://user-images.githubusercontent.com/90409597/236705788-32e33939-fc9a-40ff-8988-03450071f803.png)
 
