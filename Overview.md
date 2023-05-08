@@ -1,0 +1,1 @@
+This engine has only week 1 to make the source code lighter and faster to modify. Along with this I added new things and modified a little what already existed in the original PSXFunkin to make it easier to understand.
